@@ -1,0 +1,12 @@
+# Music Downloader - URL List
+# Paste your kuwo.cn song URLs below (one per line)
+# Lines starting with '#' are comments and will be ignored
+# Blank lines are also skipped
+#
+# Supported URL types:
+#   1. kuwo.cn play_detail page -> paste the browser URL
+#   2. Direct CDN MP3 URL       -> F12 -> Network -> filter "mp3" -> copy link
+#
+https://lv-sycdn.kuwo.cn/66ec3f3b7070ee618efd2f3d7493cf45/6a401c29/resource/30106/trackmedia/M800000BeqZB1QfJce.mp3
+https://lv-sycdn.kuwo.cn/74910580b67d2d4f3d6889ced0f93e73/6a401d1f/resource/30106/trackmedia/M500000qMoyY2E4uqV.
+https://lv-sycdn.kuwo.cn/669578ee1524fe371232dc7b44607d5f/6a401fa4/resource/30106/trackmedia/M5000043uMY73Qbr5E.mp3

@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# Downloaded files
+downloads/
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/*
+!.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
